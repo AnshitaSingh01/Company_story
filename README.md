@@ -2,7 +2,7 @@
 
 A web page that turns a company’s filings into a summary a business owner can read in about a minute. Built for a FileSure hiring assessment. The sample company, Tarangini Packaging Private Limited, and all its figures are made up.
 
-**Live page:** ADD_LINK_HERE
+**Live page:** https://companystory.vercel.app
 
 ## What it shows
 
